@@ -1,0 +1,7 @@
+1. USB Controller - Intel USB 3.20 - Bus: USB
+2. Storage - Standard NVM Express Controller - Bus: PCIe / NVMe
+3. LAN - Realtek PCIe GbE Family Controller - Bus: PCIe
+4. WiFi - Intel Wi-Fi 6 AX101 - Bus: PCIe
+5. Audio - Realtek Audio - Bus: HD Audio
+6. SMBus - Intel SMBus - 51A3 - Bus: SMBus
+7. SPI - Intel SPI Controller - 51A4 - Bus: SPI

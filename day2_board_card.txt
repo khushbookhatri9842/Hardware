@@ -1,0 +1,4 @@
+Motherboard Maker: Acer
+Motherboard Model: TravelLite TL15-53M
+BIOS Version: Acer P21-C3
+BIOS Date: 26-03-2025

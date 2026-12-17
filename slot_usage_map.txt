@@ -1,0 +1,8 @@
+RAM Slot 1: USED - 8GB, 3200 MHz
+RAM Slot 2: FREE - Khali hai
+
+M.2 Slot 1: USED - 512GB NVMe SSD
+M.2 Slot 2: unknown
+
+SATA Ports: unknown
+PCIe Slots: unknown - Sealed laptop, khola nahi
