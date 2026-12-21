@@ -1,0 +1,7 @@
+component,make_model,key_spec,user_replaceable
+motherboard,Acer TL15-53M Motherboard,Intel 13th Gen Platform,No
+CPU,Intel Core i3-1305U,5 Cores 6 Threads up to 4.5GHz,No
+RAM,16GB DDR4,3200 MHz 2 Slots up to 64GB,Yes
+storage,512GB NVMe SSD,512GB PCIe NVMe,Yes
+GPU,Intel UHD Graphics,Integrated Graphics,No
+power source,Acer 65W AC Adapter,65W 19.5V,Yes
